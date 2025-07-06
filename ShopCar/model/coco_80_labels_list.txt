@@ -1,0 +1,10 @@
+bottle-glass
+bottle-plastic
+cup-disposable
+cup-handle
+glass-mug
+glass-normal
+glass-wine
+gym bottle
+tin can
+
