@@ -287,7 +287,7 @@ if __name__ == "__main__":
                     server.send_frame(frame)
                     
                     # 本地显示（可选）
-                    cv2.imshow('Camera', frame)
+                    # cv2.imshow('Camera', frame)
                     
                     # 按 'q' 退出
                     if cv2.waitKey(1) & 0xFF == ord('q'):
